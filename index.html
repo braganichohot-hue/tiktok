@@ -1,28 +1,64 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#ffffff">
-<title>Pesquisa de Experiência — Demonstração</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>Pesquisa em Foco — Experiência demonstrativa</title>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <div class="app-shell">
-  <header class="topbar"><a class="brand" href="#" aria-label="Pesquisa em Foco"><span class="brand-mark">P</span><span>Pesquisa<span class="brand-light"> em Foco</span></span></a><span class="tag">DEMONSTRAÇÃO</span></header>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Pesquisa em Foco"><span class="brand-mark">P</span><span>Pesquisa<span class="brand-light"> em Foco</span></span></a>
+    <span class="demo-tag">MODO DEMONSTRAÇÃO</span>
+  </header>
+
+  <section class="wallet" aria-label="Painel demonstrativo">
+    <div class="wallet-top">
+      <div><span class="wallet-label">SALDO DEMONSTRATIVO</span><div class="balance" id="balance">R$ 0,00</div></div>
+      <div class="wallet-icon">↗</div>
+    </div>
+    <div class="wallet-bottom">
+      <span><b id="answeredCount">0</b>/11 perguntas respondidas</span>
+      <span>+ R$ 79,00 por resposta*</span>
+    </div>
+    <div class="wallet-progress"><div id="walletProgress"></div></div>
+    <p class="wallet-note">*Valor ilustrativo para demonstração da interface; não representa pagamento, crédito ou saldo sacável.</p>
+  </section>
+
   <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
   <main id="main" class="main-card">
     <section class="quiz-view" id="quizView">
       <div class="question-meta"><span id="questionCounter">PERGUNTA 1 DE 11</span><div class="dots" id="dots" aria-label="Progresso"></div></div>
-      <h1 id="questionTitle">Como você avalia sua experiência geral na plataforma?</h1>
+      <h1 id="questionTitle"></h1>
       <div class="options" id="options" role="radiogroup" aria-labelledby="questionTitle"></div>
       <div class="actions"><button id="backBtn" class="back-btn" type="button" disabled>Voltar</button><button id="nextBtn" class="next-btn" type="button" disabled>Continuar <span>›</span></button></div>
     </section>
+
+    <section id="interruptionView" class="interruption-view" hidden>
+      <div class="pause-symbol">✦</div>
+      <p class="eyebrow">PAUSA DA PESQUISA</p>
+      <h1 id="pauseTitle">Você está indo muito bem!</h1>
+      <p class="pause-copy" id="pauseCopy">Você concluiu 3 perguntas. Faça uma pequena pausa antes de continuar.</p>
+      <div class="pause-stats"><div><strong id="pauseAnswered">3</strong><span>Perguntas respondidas</span></div><div><strong id="pauseIllustrative">R$ 237,00</strong><span>Acumulado ilustrativo</span></div></div>
+      <p class="demo-disclaimer">Os valores exibidos são simulados e não constituem promessa de remuneração ou disponibilidade para saque.</p>
+      <button id="continueBtn" class="next-btn continue-btn" type="button">CONTINUAR <span>→</span></button>
+    </section>
+
     <section id="completeView" class="complete-view" hidden>
-      <div class="complete-icon">✓</div><p class="eyebrow">PESQUISA CONCLUÍDA</p><h1>Obrigado por compartilhar sua opinião!</h1><p class="complete-copy">Suas respostas foram registradas apenas nesta demonstração local. Nenhum pagamento, prêmio ou saque é oferecido por este protótipo.</p>
-      <div class="summary"><div><span>Perguntas respondidas</span><strong>11 de 11</strong></div><div><span>Status</span><strong>Concluído</strong></div></div>
-      <button id="restartBtn" class="next-btn restart">Responder novamente</button>
+      <div class="complete-icon">✓</div><p class="eyebrow">PESQUISA CONCLUÍDA</p><h1>Obrigado por compartilhar sua opinião!</h1>
+      <p class="complete-copy">Você concluiu as 11 perguntas desta demonstração.</p>
+      <div class="summary">
+        <div><span>Perguntas respondidas</span><strong>11 de 11</strong></div>
+        <div><span>Total ilustrativo</span><strong>R$ 869,00</strong></div>
+        <div><span>Status</span><strong>Concluído</strong></div>
+      </div>
+      <p class="demo-disclaimer">R$ 869,00 é apenas uma simulação matemática (11 × R$ 79,00). Nenhum pagamento foi realizado ou está disponível para saque.</p>
+      <button id="restartBtn" class="next-btn restart" type="button">Responder novamente</button>
     </section>
   </main>
-  <footer>Protótipo independente para demonstração de interface. Não é afiliado, patrocinado ou operado por TikTok ou qualquer outra plataforma. <a href="privacy.html">Privacidade</a></footer>
+  <footer>Protótipo independente de pesquisa demonstrativa. Não é afiliado, patrocinado ou operado pelo TikTok ou por qualquer outra plataforma. <a href="privacy.html">Privacidade</a></footer>
 </div>
 <script src="app.js"></script>
 </body></html>

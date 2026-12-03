@@ -1,0 +1,12 @@
+{
+  "name": "pesquisa-em-foco",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Protótipo independente de questionário com painel de valores ilustrativos",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
